@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portafolio DCU · Yair Ibarguen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F5F8FB;--surface:#FFFFFF;--ink:#1E293B;--navy:#003865;--soft:#E3ECF5;--ok:#1F6B45;--okbg:#E4F3EA;--warn:#8A3B00;--warnbg:#FBEBDD;--line:#B8C7D6;--link:#003865;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E1A27;--surface:#16273A;--ink:#EAF1F8;--navy:#9CC8F0;--soft:#1D3550;--ok:#8FD8AE;--okbg:#14352A;--warn:#FFC999;--warnbg:#3B2616;--line:#3A5370;--link:#9CC8F0;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0E1A27;--surface:#16273A;--ink:#EAF1F8;--navy:#9CC8F0;--soft:#1D3550;--ok:#8FD8AE;--okbg:#14352A;--warn:#FFC999;--warnbg:#3B2616;--line:#3A5370;--link:#9CC8F0;color-scheme:dark}
+html{scroll-padding-top:5rem;font-size:112.5%}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Atkinson Hyperlegible",Verdana,Arial,sans-serif;line-height:1.65}
+a{color:var(--link);text-underline-offset:.2em;text-decoration-thickness:2px}
+:focus-visible{outline:4px solid #E8A200;outline-offset:3px;border-radius:4px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+header.top{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:2px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;padding-top:.6rem;padding-bottom:.6rem}
+.brand{font-weight:700;color:var(--navy);margin-right:auto;text-decoration:none}
+nav{display:flex;gap:.25rem;flex-wrap:wrap}
+nav a{padding:.5rem .8rem;min-height:48px;display:inline-flex;align-items:center;text-decoration:none;border-radius:8px;font-weight:700}
+nav a:hover{background:var(--soft)}
+.tools button{min-height:48px;min-width:48px;font:inherit;font-weight:700;background:var(--soft);color:var(--ink);border:2px solid var(--line);border-radius:8px;cursor:pointer;margin-left:.25rem}
+.hero{padding:3.5rem 0 3rem;display:grid;grid-template-columns:1.4fr 1fr;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.1;margin:0 0 1rem;color:var(--navy)}
+.hero p.lead{font-size:1.2rem;max-width:34rem;margin:0 0 1.5rem}
+.meta{font-size:.95rem;color:var(--ink);opacity:.9;margin:0 0 1.5rem}
+.btn{display:inline-flex;align-items:center;min-height:56px;padding:0 1.5rem;background:var(--navy);color:var(--bg);font-weight:700;border-radius:10px;text-decoration:none;margin:0 .5rem .5rem 0}
+.btn.alt{background:transparent;color:var(--navy);border:3px solid var(--navy)}
+.phone{width:min(100%,17rem);margin:0 auto;background:var(--surface);border:3px solid var(--navy);border-radius:2rem;padding:1.1rem 1rem 1.3rem;box-shadow:0 0 0 8px var(--soft)}
+.phone .bar{height:14px;background:var(--soft);border-radius:8px;overflow:hidden}
+.phone .bar i{display:block;width:66%;height:100%;background:var(--navy)}
+.phone small{display:block;margin:.4rem 0 .9rem;font-weight:700}
+.phone h2{font-size:1.25rem;margin:0 0 .8rem;color:var(--navy)}
+.phone .opt{border:2px solid var(--navy);border-radius:10px;padding:.8rem;margin-bottom:.6rem;font-weight:700}
+.phone .opt.on{background:var(--navy);color:var(--bg)}
+.phone .voice{display:flex;gap:.5rem;align-items:center;margin-top:.8rem;font-weight:700;background:var(--soft);padding:.6rem .8rem;border-radius:10px}
+section{padding:3rem 0;border-top:2px solid var(--line)}
+section h2{font-size:clamp(1.6rem,3.5vw,2.2rem);color:var(--navy);margin:0 0 .5rem;line-height:1.2}
+section>.wrap>p.sub{max-width:44rem;margin:0 0 1.75rem}
+.grid{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
+.card{background:var(--surface);border:2px solid var(--line);border-radius:12px;padding:1.25rem}
+.card h3{margin:0 0 .5rem;color:var(--navy);font-size:1.15rem}
+.card p,.card li{margin:.4rem 0}
+.card ul{padding-left:1.2rem;margin:.4rem 0 0}
+.tl{list-style:none;margin:0;padding:0;border-left:4px solid var(--navy)}
+.tl li{position:relative;padding:0 0 1.5rem 1.5rem}
+.tl li::before{content:"";position:absolute;left:-12px;top:.45rem;width:20px;height:20px;border-radius:50%;background:var(--navy);border:4px solid var(--bg)}
+.tl h3{margin:0;color:var(--navy);font-size:1.15rem}
+.tl .when{font-weight:700;font-size:.95rem}
+.tl p{margin:.3rem 0 0;max-width:46rem}
+.stat{display:flex;gap:1rem;flex-wrap:wrap;margin:1.5rem 0 0}
+.stat div{flex:1 1 12rem;background:var(--soft);border-radius:12px;padding:1rem 1.2rem}
+.stat b{display:block;font-size:2rem;color:var(--navy);line-height:1.1}
+.pill{display:inline-block;padding:.15rem .7rem;border-radius:99px;font-weight:700;font-size:.9rem}
+.pill.ok{background:var(--okbg);color:var(--ok)}
+.pill.no{background:var(--warnbg);color:var(--warn)}
+.scroll{overflow-x:auto;max-width:100%}
+table{border-collapse:collapse;width:100%;min-width:42rem;background:var(--surface)}
+th,td{border:2px solid var(--line);padding:.8rem;text-align:left;vertical-align:top}
+th{background:var(--soft);color:var(--ink)}
+.ba{display:grid;gap:.6rem;grid-template-columns:1fr 1fr;margin-top:.6rem}
+.ba div{padding:.7rem;border-radius:8px}
+.ba .b{background:var(--warnbg);color:var(--warn)}
+.ba .a{background:var(--okbg);color:var(--ok)}
+.sw{display:flex;gap:1rem;flex-wrap:wrap;margin-top:1rem}
+.sw span{display:flex;align-items:center;gap:.5rem}
+.sw i{width:2.2rem;height:2.2rem;border-radius:8px;border:2px solid var(--line);display:inline-block}
+.links{list-style:none;padding:0;margin:0;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
+.links li{background:var(--surface);border:2px solid var(--line);border-radius:12px;padding:1.2rem}
+.links strong{display:block;margin-bottom:.5rem}
+.pending{color:var(--warn);font-weight:700}
+.pitch{display:grid;gap:.9rem}
+.pitch div{display:grid;grid-template-columns:7rem 1fr;gap:1rem;background:var(--surface);border:2px solid var(--line);border-radius:12px;padding:1rem 1.2rem}
+.pitch time{font-weight:700;color:var(--navy)}
+.pitch h3{margin:0 0 .3rem;font-size:1.1rem}
+.pitch p{margin:0}
+footer{padding:2.5rem 0;background:var(--navy);color:var(--bg)}
+footer a{color:var(--bg)}
+footer p{margin:.3rem 0;max-width:44rem}
+.refs li{margin-bottom:.6rem}
+@media (max-width:720px){.hero{grid-template-columns:1fr}.pitch div{grid-template-columns:1fr;gap:.2rem}.ba{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="wrap">
+  <a class="brand" href="#inicio">Yair Ibarguen · Portafolio DCU</a>
+  <nav aria-label="Secciones">
+   <a href="#proyecto">Proyecto</a><a href="#proceso">Proceso</a><a href="#pruebas">Pruebas</a><a href="#iteraciones">Mejoras</a><a href="#pitch">Pitch</a><a href="#enlaces">Enlaces</a>
+  </nav>
+  <div class="tools" role="group" aria-label="Accesibilidad">
+   <button type="button" id="amas" aria-label="Aumentar tamaño de letra">A+</button>
+   <button type="button" id="amenos" aria-label="Reducir tamaño de letra">A−</button>
+   <button type="button" id="tema" aria-label="Cambiar entre tema claro y oscuro">◐</button>
+  </div>
+ </div>
+</header>
+
+<main id="inicio">
+<div class="wrap hero">
+ <div>
+  <h1>Una aplicación de citas médicas que un adulto mayor puede usar sin pedir ayuda</h1>
+  <p class="lead">Portafolio del proyecto de Diseño Centrado en el Usuario: desde la investigación en Dosquebradas y Pereira hasta las pruebas de usabilidad y la auditoría WCAG 2.2 del prototipo final.</p>
+  <p class="meta">Yair Antonio Ibarguen Mosquera · Ingeniería de Sistemas, UNAD · Grupo 202016917_7 · Docente: Diana Lisseth Castañeda Zuluaga · 2026</p>
+  <a class="btn" href="#enlaces">Ver prototipo y video</a><a class="btn alt" href="#proceso">Ver el proceso</a>
+ </div>
+ <div class="phone" role="img" aria-label="Ilustración de la pantalla Paso 2 de 3 del prototipo, con botón Escuchar ayuda">
+  <div class="bar"><i></i></div><small>Paso 2 de 3</small>
+  <h2>¿Qué cita necesita?</h2>
+  <div class="opt on">Medicina general</div><div class="opt">Odontología</div>
+  <div class="voice">🔊 Escuchar ayuda</div>
+ </div>
+</div>
+
+<section id="proyecto">
+ <div class="wrap">
+  <h2>El problema y la propuesta</h2>
+  <p class="sub">Agendar una cita médica o consultar un subsidio en línea excluye a muchos adultos mayores. La barrera no es el desinterés: son pantallas con letra pequeña, bajo contraste y mensajes de error que asustan.</p>
+  <div class="grid">
+   <div class="card"><h3>Lo que encontramos</h3><ul><li>73,3 % depende de un familiar para trámites esenciales.</li><li>80 % señala la letra pequeña como barrera.</li><li>El miedo a equivocarse frena el uso autónomo.</li></ul></div>
+   <div class="card"><h3>Lo que propusimos</h3><ul><li>Un solo objetivo por pantalla y flujo de 3 pasos.</li><li>Letra de 18 a 24 pt y botones de más de 48 × 48 dp.</li><li>Ingreso con PIN de 4 dígitos o biometría.</li><li>Botón fijo “Escuchar ayuda” y comprobante por WhatsApp.</li></ul></div>
+   <div class="card"><h3>Para quién</h3><p><b>Don Hernando:</b> presbicia avanzada y poca experiencia bancaria.</p><p><b>Doña Rosalba:</b> artritis leve, usa smartphone y teme equivocarse.</p></div>
+  </div>
+  <p class="sub" style="margin-top:1.75rem"><b>Objetivo general:</b> evaluar la experiencia del prototipo en eficacia, eficiencia, satisfacción y accesibilidad WCAG 2.2, y mejorarlo con base en evidencias para reducir la brecha digital.</p>
+ </div>
+</section>
+
+<section id="proceso">
+ <div class="wrap">
+  <h2>El proceso en cuatro fases</h2>
+  <p class="sub">Cada fase dejó entregables que se pueden revisar.</p>
+  <ol class="tl">
+   <li><span class="when">Fase 2</span><h3>Empatía y contexto</h3><p>Matriz comparativa de plataformas colombianas (App EPS Sura, Portal Minsalud, SuperGIROS Móvil), tendencias Age-Tech y 5 referentes internacionales de accesibilidad (Gov.uk, SeniorLink UI, Google TalkBack).</p></li>
+   <li><span class="when">Fase 3</span><h3>Investigación y definición</h3><p>Arquetipos validados (Don Hernando y Doña Rosalba), resultados cuantitativos, tarjetas de insights, Customer Journey Map y preguntas “¿Cómo podríamos…?”.</p></li>
+   <li><span class="when">Fase 4</span><h3>Prototipado</h3><p>Arquitectura de información lineal, sistema de diseño accesible con macrotipografía y wireframes de alta fidelidad en Figma.</p></li>
+   <li><span class="when">Fase 5</span><h3>Evaluación e impacto</h3><p>Tres pruebas moderadas, auditoría WCAG 2.2, síntesis en Miro, prototipo iterado en Figma y 100 % de finalización de tareas sin intervención de terceros.</p></li>
+  </ol>
+  <h3 style="color:var(--navy);margin-top:2rem">Sistema visual del prototipo</h3>
+  <div class="sw">
+   <span><i style="background:#003865"></i>Azul marino #003865 · 11,4:1 sobre blanco</span>
+   <span><i style="background:#1E293B"></i>Carbón #1E293B · 14,6:1</span>
+   <span><i style="background:#64748B"></i>Gris #64748B · 4,6:1 (reemplazado)</span>
+  </div>
+ </div>
+</section>
+
+<section id="pruebas">
+ <div class="wrap">
+  <h2>Evaluación con personas reales</h2>
+  <p class="sub">Dos métodos complementarios: un test moderado con pensamiento en voz alta (Think Aloud) y una auditoría técnica WCAG 2.2 con WebAIM Contrast Checker. Sesión de 30 minutos: bienvenida (5), preguntas de contexto (4), tres tareas (15) y cierre con escala de comodidad (6).</p>
+  <div class="grid" style="margin-bottom:1.5rem">
+   <div class="card"><h3>Tarea 1</h3><p>Ingresar con el PIN de 4 dígitos.</p></div>
+   <div class="card"><h3>Tarea 2</h3><p>Agendar una cita de medicina general en 3 pasos.</p></div>
+   <div class="card"><h3>Tarea 3</h3><p>Confirmar la cita, escuchar la guía y enviar el comprobante por WhatsApp.</p></div>
+  </div>
+  <div class="scroll" tabindex="0" role="region" aria-label="Resultados de las tres sesiones">
+  <table>
+   <caption style="text-align:left;font-weight:700;padding-bottom:.5rem">Resultados por participante (éxito 100 % en los tres)</caption>
+   <thead><tr><th scope="col">Participante</th><th scope="col">Tiempos</th><th scope="col">Fricciones</th><th scope="col">Emoción</th></tr></thead>
+   <tbody>
+    <tr><th scope="row">P1 · hombre, 72 años<br>Presbicia avanzada (Don Hernando)</th><td>T1 38 s · T2 1 min 45 s · T3 52 s<br><b>Total 3 min 15 s</b></td><td>Tocó “Olvidé mi clave” por cercanía al teclado. Pidió más contraste en el texto secundario.</td><td>Tensión inicial; alivio y orgullo ante el mensaje verde. Duda: “¿Si me equivoco se bloquea la cuenta?”</td></tr>
+    <tr><th scope="row">P2 · mujer, 66 años<br>Artritis leve (Doña Rosalba)</th><td>T1 24 s · T2 1 min 20 s · T3 40 s<br><b>Total 2 min 24 s</b></td><td>Dos fallos al elegir fecha: celdas contiguas sin separación (se necesitan 8 dp).</td><td>Seguridad y entusiasmo; valoró “Escuchar guía”.</td></tr>
+    <tr><th scope="row">P3 · mujer, 75 años<br>Baja alfabetización digital</th><td>T1 55 s · T2 2 min 30 s · T3 1 min 10 s<br><b>Total 4 min 35 s</b> (con guía de voz)</td><td>Tocó “Paso 1 de 3” creyendo que era un botón. Buscó un botón “Regresar”. El ícono de voz no tenía texto.</td><td>Inseguridad al inicio; alta satisfacción al llegar el comprobante a WhatsApp.</td></tr>
+   </tbody>
+  </table>
+  </div>
+  <div class="stat">
+   <div><b>92 %</b>cumplimiento de contraste en texto principal</div>
+   <div><b>3</b>brechas WCAG detectadas</div>
+   <div><b>&lt; 5 min</b>por flujo completo, en los tres casos</div>
+  </div>
+  <p style="max-width:46rem;margin-top:1.25rem">Las brechas: etiquetas secundarias en gris con 4,6:1, separación de solo 2 dp entre fechas y un ícono de audio sin texto. Los hallazgos se agruparon en Miro en cuatro clústeres: controles claros, precisión motora, seguridad emocional y accesibilidad visual y auditiva.</p>
+ </div>
+</section>
+
+<section id="iteraciones">
+ <div class="wrap">
+  <h2>Qué cambió en el prototipo</h2>
+  <p class="sub">Cuatro ajustes en Figma, cada uno ligado a una evidencia y a un criterio de accesibilidad.</p>
+  <div class="grid">
+   <div class="card"><h3>1. Progreso y voz sin ambigüedad</h3><p><b>Evidencia:</b> P3 tocó “Paso 1 de 3” y dudó ante el altavoz.</p><div class="ba"><div class="b">Antes: ícono de altavoz sin texto; barra parecida a un botón.</div><div class="a">Después: “Escuchar ayuda” visible; barra distinta a los botones con relieve.</div></div><p><span class="pill ok">WCAG 3.2.4</span></p></div>
+   <div class="card"><h3>2. Toques sin error</h3><p><b>Evidencia:</b> P1 y P2 tocaron donde no querían.</p><div class="ba"><div class="b">Antes: 2 dp entre fechas; enlace junto al teclado.</div><div class="a">Después: 10 dp de separación, áreas de 56 × 56 dp, enlaces secundarios fuera del teclado.</div></div><p><span class="pill ok">WCAG 2.5.8</span></p></div>
+   <div class="card"><h3>3. Texto secundario legible</h3><p><b>Evidencia:</b> P1 hizo esfuerzo visual al leer dirección y hora.</p><div class="ba"><div class="b">Antes: gris #64748B, 4,6:1; cuerpo de 16 pt.</div><div class="a">Después: carbón #1E293B, 14,6:1; cuerpo de 18 pt.</div></div><p><span class="pill ok">WCAG 1.4.6</span></p></div>
+   <div class="card"><h3>4. Corregir sin miedo</h3><p><b>Evidencia:</b> P1 temió bloquear su cuenta; P3 buscó cómo volver.</p><div class="ba"><div class="b">Antes: sin botón “Atrás” visible.</div><div class="a">Después: botón fijo “← Volver al paso anterior” y el mensaje “No te preocupes, puedes corregir cualquier dato antes de confirmar”.</div></div><p><span class="pill ok">WCAG 3.3.4</span></p></div>
+  </div>
+  <p style="max-width:46rem;margin-top:1.5rem"><b>Impacto:</b> la inclusión no se logra solo agrandando la letra. Se logra quitando el castigo por equivocarse: un objetivo por pantalla, confirmación por voz, espacio generoso para los dedos y respaldo automático por WhatsApp.</p>
+ </div>
+</section>
+
+<section id="pitch">
+ <div class="wrap">
+  <h2>Elevator pitch de 5 minutos</h2>
+  <p class="sub">Guion de la sustentación individual en video, en seis bloques.</p>
+  <div class="pitch">
+   <div><time>0:00 – 0:40</time><span><h3>Introducción</h3><p>Presentación de Yair Antonio Ibarguen Mosquera y del proyecto de diseño inclusivo desarrollado en Risaralda.</p></span></div>
+   <div><time>0:40 – 1:30</time><span><h3>Propósito</h3><p>La brecha digital de adultos mayores como Don Hernando y Doña Rosalba: el 73,3 % depende de familiares por interfaces pequeñas, complejas y que generan miedo al error.</p></span></div>
+   <div><time>1:30 – 2:20</time><span><h3>Propuesta de valor</h3><p>App con pasos lineales, macrotipografía AAA, asistente de voz y confirmación por WhatsApp que devuelve la autonomía.</p></span></div>
+   <div><time>2:20 – 3:40</time><span><h3>Argumentos y evidencia</h3><p>Resultados de las 3 pruebas y la auditoría WCAG 2.2: menos de 4 minutos por tarea, 100 % de éxito y 4 iteraciones en Figma nacidas de los hallazgos en Miro.</p></span></div>
+   <div><time>3:40 – 4:25</time><span><h3>Diferenciación</h3><p>No esconde un “modo fácil”: nace del diseño universal, con tranquilidad emocional, prevención de errores y accesibilidad motora y visual desde el origen.</p></span></div>
+   <div><time>4:25 – 5:00</time><span><h3>Llamada a la acción</h3><p>Invitar a entidades de salud, municipios y desarrolladores a adoptar estos criterios validados.</p></span></div>
+  </div>
+ </div>
+</section>
+
+<section id="enlaces">
+ <div class="wrap">
+  <h2>Enlaces del proyecto</h2>
+  <p class="sub">Prototipo, tablero de hallazgos y video de sustentación.</p>
+  <ul class="links">
+   <li><strong>Prototipo en Figma (iterado)</strong><a href="https://www.figma.com/design/nzGK3uwiF8LMhlLgDafxeZ/Fase4_DCU_Yair_Ibarguen?node-id=0-1&amp;p=f&amp;t=nJmpvxGJh8puwmu5-0" target="_blank" rel="noopener">Abrir prototipo (se abre en una pestaña nueva)</a></li>
+   <li><strong>Tablero de afinidad en Miro</strong><span class="pending">Enlace pendiente de agregar</span></li>
+   <li><strong>Video Elevator Pitch (5 min)</strong><span class="pending">Enlace de YouTube pendiente de agregar</span></li>
+  </ul>
+ </div>
+</section>
+
+<section id="conclusiones">
+ <div class="wrap">
+  <h2>Conclusiones</h2>
+  <div class="grid">
+   <div class="card"><p>Combinar el test moderado con la auditoría WCAG 2.2 destapó fricciones que el prototipo inicial no mostraba: el espaciado en fechas y los controles sin texto.</p></div>
+   <div class="card"><p>Las iteraciones mejoraron claridad, tolerancia al error y comodidad motora. El DCU es un ciclo que se sostiene en evidencia, no en suposiciones del diseñador.</p></div>
+   <div class="card"><p>El portafolio y el pitch reúnen las competencias investigativas, técnicas y éticas de un ingeniero de sistemas unadista para cerrar brechas reales de desigualdad digital.</p></div>
+  </div>
+  <h3 style="color:var(--navy);margin-top:2.5rem">Referencias</h3>
+  <ul class="refs">
+   <li>Baxter, K., Courage, C., &amp; Caine, K. (2021). <i>Understanding your users: A practical guide to user research methods</i>. Morgan Kaufmann.</li>
+   <li>DANE. (2023). <i>Brecha digital y uso de TIC en personas mayores en Colombia</i>. DANE.</li>
+   <li>Lago, P. (2021). <i>Introducción al Diseño Centrado en el Usuario</i>. Repositorio Institucional UNAD. <a href="https://repository.unad.edu.co/handle/10596/41563" target="_blank" rel="noopener">repository.unad.edu.co</a></li>
+   <li>Microsoft. (2023). <i>Microsoft Accessibility &amp; Inclusive Design Toolkit</i>. <a href="https://www.microsoft.com/en-us/accessibility" target="_blank" rel="noopener">microsoft.com/accessibility</a></li>
+   <li>Nielsen Norman Group. (2024). <i>Usability Testing Articles and Reports: Moderated Testing with Older Adults</i>. <a href="https://www.nngroup.com/articles/" target="_blank" rel="noopener">nngroup.com/articles</a></li>
+   <li>Rubin, J., &amp; Chisnell, D. (2021). <i>Handbook of Usability Testing</i> (2.ª ed.). Wiley.</li>
+   <li>W3C. (2023). <i>Web Content Accessibility Guidelines (WCAG) 2.2</i>. <a href="https://www.w3.org/TR/WCAG22/" target="_blank" rel="noopener">w3.org/TR/WCAG22</a></li>
+  </ul>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <p><b>Yair Antonio Ibarguen Mosquera</b></p>
+  <p>Universidad Nacional Abierta y a Distancia (UNAD) · Escuela de Ciencias Básicas, Tecnología e Ingeniería · Ingeniería de Sistemas · Diseño Centrado en el Usuario · 2026</p>
+ </div>
+</footer>
+
+<script>
+(function(){
+ var root=document.documentElement,size=112.5;
+ function setSize(v){size=Math.max(100,Math.min(150,v));root.style.fontSize=size+"%";}
+ document.getElementById("amas").addEventListener("click",function(){setSize(size+12.5);});
+ document.getElementById("amenos").addEventListener("click",function(){setSize(size-12.5);});
+ document.getElementById("tema").addEventListener("click",function(){
+  var dark=root.getAttribute("data-theme")==="dark"||(root.getAttribute("data-theme")!=="light"&&window.matchMedia("(prefers-color-scheme: dark)").matches);
+  root.setAttribute("data-theme",dark?"light":"dark");
+ });
+})();
+</script>
+</body>
+</html>
